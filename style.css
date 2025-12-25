@@ -1,0 +1,225 @@
+/* Базалық баптаулар */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Навигация */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 60px;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    letter-spacing: 5px;
+    font-weight: 500;
+}
+
+.menu-trigger {
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-bottom: 1px solid #000;
+}
+
+/* Негізгі Контейнер */
+.product-page {
+    display: flex;
+    min-height: 100vh;
+    padding-top: 80px;
+}
+
+/* Сурет бөлімі */
+.image-wrapper {
+    flex: 1.2;
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    opacity: 0; /* JS арқылы анимацияланады */
+}
+
+.image-wrapper img {
+    max-width: 85%;
+    height: auto;
+    transition: transform 0.8s ease;
+}
+
+.image-wrapper img:hover {
+    transform: scale(1.05);
+}
+
+/* Мәтін бөлімі */
+.content-wrapper {
+    flex: 0.8;
+    padding: 100px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 0; /* JS арқылы анимацияланады */
+}
+
+.breadcrumb {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 30px;
+    max-width: 450px;
+}
+
+.product-details {
+    font-size: 13px;
+    margin-bottom: 40px;
+    color: #666;
+}
+
+.price {
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+/* Түйме */
+.btn {
+    display: inline-block;
+    padding: 18px 50px;
+    border: 1px solid #000;
+    text-decoration: none;
+    color: #000;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    transition: 0.4s;
+    width: fit-content;
+}
+
+.btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Мобильді нұсқа */
+@media (max-width: 1024px) {
+    .product-page { flex-direction: column; }
+    .content-wrapper { padding: 50px 30px; }
+    h1 { font-size: 48px; }
+}
+/* Collection Section */
+.collection-section {
+    padding: 100px 60px;
+    border-top: 1px solid #eee;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.grid-item {
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.grid-item img {
+    width: 100%;
+    height: auto;
+    background-color: #f9f9f9;
+    margin-bottom: 20px;
+}
+
+.grid-item h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.grid-item p {
+    color: #888;
+    font-size: 13px;
+}
+
+/* Footer Style */
+.site-footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 80px 60px 30px;
+    margin-top: 100px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+.footer-column h4 {
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: #888;
+}
+
+.footer-column input {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #555;
+    color: white;
+    padding: 10px 0;
+    width: 250px;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #555;
+    border-top: 1px solid #333;
+    padding-top: 30px;
+}
+
+/* Mobile responsive for grid */
+@media (max-width: 768px) {
+    .product-grid { grid-template-columns: 1fr; }
+    .footer-content { flex-direction: column; gap: 40px; }
+}
